@@ -1,0 +1,6 @@
+{
+  "name": "Livit Real Estate",
+  "description": "A modern real estate and property management application designed to elevate the way people find and experience their next home.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
